@@ -1,4 +1,4 @@
-# Introduction to computer networks 
+# INTRODUCTION TO COMPUTER NETWORKS 
 
 ![Network Logo](https://www.cisco.com/content/dam/cisco-cdc/site/images/legacy/assets/swa/img/anchor-info/what-is-computer-networking-800x450.svg)
 
